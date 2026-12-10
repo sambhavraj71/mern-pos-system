@@ -39,6 +39,14 @@ export default function Login() {
 
   return (
     <div className="h-screen flex justify-center items-center">
+          <div style={{ padding: "10px", background: "#f8fafc", borderRadius: "8px", fontSize: "13px" }}>
+          <h4 style={{ margin: "0 0 8px" }}>Demo Credentials for Review</h4>
+          
+          <p>Admin (POS): admin@posdemo.com | Admin@12345</p>
+          <p style={{ marginBottom: 0, color: "#d97706" }}>
+            Note: Backend is hosted on Render's free service, so it may take a little time to start up on the first visit.
+          </p>
+        </div>
       <form
         onSubmit={submitHandler}
         className="border p-6 rounded w-96"
@@ -79,13 +87,6 @@ export default function Login() {
       </form>
     </div>
 
-    <div style={{ padding: "10px", background: "#f8fafc", borderRadius: "8px", fontSize: "13px" }}>
-    <h4 style={{ margin: "0 0 8px" }}>Demo Credentials for Review</h4>
-    
-    <p>Admin (POS): admin@posdemo.com | Admin@12345</p>
-    <p style={{ marginBottom: 0, color: "#d97706" }}>
-      Note: Backend is hosted on Render's free service, so it may take a little time to start up on the first visit.
-    </p>
-  </div>
+
   );
 }
